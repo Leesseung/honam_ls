@@ -1,0 +1,10 @@
+Django==4.2.24
+djangorestframework==3.16.1
+django-cors-headers==4.9.0
+djangorestframework-simplejwt==5.5.1
+drf-spectacular==0.28.0
+python-dotenv==1.1.1
+scikit-learn==1.6.1
+numpy==2.0.2
+pandas==2.3.2
+gunicorn==21.2.0
